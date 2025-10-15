@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Інтелектуальні інформаційні системи</title>
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+      line-height:1.6;
+      color:#333;
+      background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+      min-height:100vh;
+    }
+    .container{max-width:1200px;margin:0 auto;padding:20px;}
+    header{background:rgba(255,255,255,0.95);padding:30px 0;text-align:center;box-shadow:0 4px 6px rgba(0,0,0,0.1);margin-bottom:30px;border-radius:10px;}
+    h1{color:#667eea;font-size:2.5em;margin-bottom:10px;}
+    .subtitle{color:#666;font-size:1.1em;}
+    .main-content{background:white;border-radius:10px;padding:40px;box-shadow:0 10px 30px rgba(0,0,0,0.2);}
+    .nav-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:30px;}
+    .nav-card{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);padding:25px;border-radius:10px;cursor:pointer;transition:transform 0.3s,box-shadow 0.3s;color:white;text-decoration:none;display:block;}
+    .nav-card:hover{transform:translateY(-5px);box-shadow:0 10px 20px rgba(0,0,0,0.3);}
+    .nav-card .icon{font-size:2em;margin-bottom:10px;}
+    .nav-card h3{font-size:1.3em;margin-bottom:10px;}
+    .content-section{display:none;animation:fadeIn 0.5s;}
+    .content-section.active{display:block;}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+    .back-button{background:#667eea;color:white;border:none;padding:12px 25px;border-radius:5px;cursor:pointer;font-size:1em;margin-bottom:20px;transition:background 0.3s;}
+    .back-button:hover{background:#764ba2;}
+    .section-content h2{color:#667eea;margin-top:30px;margin-bottom:15px;padding-bottom:10px;border-bottom:2px solid #667eea;}
+    .section-content p{text-align:justify;margin-bottom:15px;}
+    ul{margin-left:30px;margin-bottom:15px;}
+    li{margin-bottom:8px;}
+    @media(max-width:768px){h1{font-size:1.8em;}.nav-grid{grid-template-columns:1fr;}.main-content{padding:20px;}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Інтелектуальні інформаційні системи</h1>
+      <p class="subtitle">Портал про сучасні технології штучного інтелекту</p>
+    </header>
+
+    <div class="main-content">
+      <div id="home" class="content-section active">
+        <h2>Ласкаво просимо!</h2>
+        <p>Оберіть напрямок, щоб дізнатися більше про сучасні технології інтелектуальних систем:</p>
+        <div class="nav-grid">
+          <div class="nav-card" onclick="showSection('chatgpt')"><div class="icon">💬</div><h3>ChatGPT</h3><p>Можливості програми</p></div>
+          <div class="nav-card" onclick="showSection('expert')"><div class="icon">🧠</div><h3>Експертні системи</h3></div>
+          <div class="nav-card" onclick="showSection('neural')"><div class="icon">🔗</div><h3>Нейронні мережі</h3></div>
+          <div class="nav-card" onclick="showSection('semantic-web')"><div class="icon">🌐</div><h3>Semantic Web</h3></div>
+          <div class="nav-card" onclick="showSection('semantic-wiki')"><div class="icon">📚</div><h3>Semantic Wiki</h3></div>
+          <div class="nav-card" onclick="showSection('machine-learning')"><div class="icon">📊</div><h3>Машинне навчання</h3></div>
+          <div class="nav-card" onclick="showSection('deep-learning')"><div class="icon">🎯</div><h3>Глибинне навчання</h3></div>
+          <div class="nav-card" onclick="showSection('search')"><div class="icon">🔍</div><h3>Інтелектуальні пошукові системи</h3></div>
+          <div class="nav-card" onclick="showSection('multiagent')"><div class="icon">👥</div><h3>Мультиагентні системи</h3></div>
+          <div class="nav-card" onclick="showSection('recommendation')"><div class="icon">⭐</div><h3>Рекомендаційні системи</h3></div>
+          <div class="nav-card" onclick="showSection('text-mining')"><div class="icon">📝</div><h3>Text Mining</h3></div>
+          <div class="nav-card" onclick="showSection('data-mining')"><div class="icon">💎</div><h3>Data Mining</h3></div>
+        </div>
+      </div>
+
+      <div id="chatgpt" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>ChatGPT (можливості програми)</h2><p>ChatGPT — це потужна мовна модель штучного інтелекту, створена для розуміння та генерації людської мови. Вона може відповідати на запитання, створювати тексти, допомагати з програмуванням, перекладом, навчанням і творчими завданнями. ChatGPT працює на основі глибоких нейронних мереж, навчених на величезних обсягах даних. Система розпізнає контекст розмови, вміє вести діалог природною мовою та підлаштовується під стиль користувача. Застосовується у сфері освіти, бізнесу, customer support, креативного письма та розробки. Це один із найяскравіших прикладів інтерактивних інтелектуальних систем нового покоління.</div></div>
+
+      <div id="expert" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Експертні системи</h2><p>Експертні системи — це програми, які відтворюють процес прийняття рішень експерта у певній предметній області. Вони складаються з бази знань (фактів і правил) та механізму виведення, який робить логічні висновки. Такі системи допомагають приймати рішення в медицині, юриспруденції, фінансах, технічній діагностиці та інших галузях, де необхідна точна оцінка ситуації. Експертна система не просто зберігає інформацію, а й пояснює, як вона дійшла до висновку, що робить її корисною для навчання. Її головна мета — замінити або доповнити людського експерта, коли його немає поруч.</div></div>
+
+      <div id="neural" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Нейронні мережі</h2><p> Нейронні мережі — це математичні моделі, натхненні роботою людського мозку. Вони складаються з великої кількості штучних нейронів, які обробляють інформацію, навчаючись на прикладах. Нейронні мережі можуть розпізнавати зображення, мову, звуки, тексти та навіть емоції. Вони лежать в основі сучасного машинного навчання, ChatGPT, систем рекомендацій, автономних автомобілів та роботів. Глибокі нейронні мережі дозволяють досягати високої точності у складних завданнях, таких як прогнозування, переклад, розпізнавання об’єктів. Їхня гнучкість робить їх ключовою технологією майбутнього штучного інтелекту.</div></div>
+
+      <div id="semantic-web" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Semantic Web (Семантичний Веб)</h2>Semantic Web (Семантичний веб) — це концепція розвитку Інтернету, у якій інформація подається у формі, зрозумілій не лише людям, а й комп’ютерам. Завдяки використанню онтологій, метаданих і зв’язків між даними, Semantic Web дозволяє машинам “розуміти” зміст сторінок, а не просто читати текст. Це відкриває шлях до автоматичного пошуку, аналізу, інтеграції та використання даних у різних системах. Наприклад, система може самостійно знайти всі статті про певну тему, навіть якщо вони мають різну структуру. Semantic Web — це основа для створення інтелектуального Інтернету майбутнього.</ul></div></div>
+
+      <div id="semantic-wiki" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Semantic Wiki</h2>Semantic Wiki — це поєднання звичайної вікі-системи (як Wikipedia) із семантичними технологіями. Користувачі можуть не просто створювати статті, а й додавати до них метадані — структури, які описують зміст більш формально. Це дозволяє здійснювати більш розумний пошук і аналіз інформації. Semantic Wiki використовується для організації знань у наукових, корпоративних і освітніх проектах. Вона допомагає систематизувати великі обсяги інформації, створюючи «живу базу знань», з якої можна автоматично отримувати нові висновки. Такий підхід перетворює звичайну енциклопедію у справжню інтелектуальну систему.</li></ul></div></div>
+
+      <div id="machine-learning" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Машинне навчання </h2>  Це підгалузь штучного інтелекту, що дозволяє комп’ютерам навчатися на даних і вдосконалювати свої результати без явного програмування. Алгоритми аналізують вхідні дані, знаходять закономірності й роблять прогнози. Завдяки цьому машини можуть розпізнавати обличчя, перекладати мови, пропонувати музику, виявляти шахрайство або прогнозувати попит. Існують різні типи навчання: з учителем, без учителя, з підкріпленням. Машинне навчання є фундаментом для багатьох сучасних технологій, таких як ChatGPT, автономні авто, медичні діагностичні системи та торговельні алгоритми.</li></ul></div></div>
+
+      <div id="deep-learning" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Глибинне навчання </h2> спеціальний напрям машинного навчання, який використовує багатошарові нейронні мережі (deep neural networks). Воно дозволяє моделі самостійно знаходити складні закономірності у великих наборах даних. Цей підхід забезпечив прорив у комп’ютерному зорі, розпізнаванні мовлення, перекладі текстів та створенні реалістичних зображень. Глибинні мережі здатні працювати з необробленими даними — наприклад, зображеннями чи аудіо — і навчатися без ручного створення ознак. Завдяки глибинному навчанню машини наближаються до людського рівня розуміння складної інформації.</li></ul></div></div>
+
+      <div id="search" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Інтелектуальні пошукові системи</h2>Інтелектуальні пошукові системи виходять за межі звичайного пошуку за ключовими словами. Вони розуміють контекст запиту, враховують попередні дії користувача, його інтереси та семантику тексту. Такі системи можуть знаходити не просто сторінки, а конкретні відповіді чи факти. Вони використовують штучний інтелект, машинне навчання, обробку природної мови та семантичний аналіз. Прикладами є сучасні версії Google Search або корпоративні пошукові рішення з розумінням намірів користувача. Мета — зробити пошук не просто точним, а по-справжньому «розумним».</li></ul></div></div>
+
+      <div id="multiagent" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Мультиагентні системи (Multiagent Systems)</h2>Мультиагентні системи складаються з кількох автономних агентів, які взаємодіють між собою для досягнення спільної мети. Кожен агент має власні знання, цілі та можливості. Такі системи застосовуються в робототехніці, транспортних мережах, фінансах, кібербезпеці, іграх та логістиці. Наприклад, рій дронів може координувати дії без централізованого управління. Мультиагентний підхід імітує природну взаємодію — як у колонії мурах або групі людей. Цей напрям відкриває шлях до створення децентралізованих, адаптивних і самонавчальних систем нового покоління.</li></ul></div></div>
+
+      <div id="recommendation" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Рекомендаційні системи</h2>Рекомендаційні системи Рекомендаційні системи — це алгоритми, які аналізують поведінку користувачів і пропонують персоналізований контент: фільми, музику, товари, статті тощо. Вони використовують дані про попередні дії, оцінки, вподобання та схожих користувачів. Наприклад, Netflix пропонує фільми, що можуть сподобатися, а Amazon — товари, схожі на попередні покупки. Основні методи включають колаборативну фільтрацію, контентний аналіз і гібридні моделі. Рекомендаційні системи значно покращують досвід користувачів і підвищують ефективність сервісів, роблячи інформаційні потоки індивідуальними.</li></ul></div></div>
+
+      <div id="text-mining" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Розпізнавання тексту (Text Mining)</h2>Text Mining — це процес автоматичного аналізу текстових даних з метою виділення корисної інформації. Він поєднує лінгвістику, машинне навчання та статистику. З його допомогою можна виявляти тренди, емоції, теми чи зв’язки між поняттями у великих масивах текстів — наприклад, у соцмережах, відгуках, статтях або звітах. Text Mining використовується у маркетингу, аналітиці, науці, політиці. Завдяки цій технології можливо перетворювати неструктуровані тексти у зрозумілі дані, що полегшує прийняття рішень на основі реальної інформації.</li></ul></div></div>
+
+      <div id="data-mining" class="content-section"><button class="back-button" onclick="showSection('home')">← Назад</button><div class="section-content"><h2>Інтелектуальний аналіз даних (Data Mining)</h2>Data Mining — це процес виявлення прихованих закономірностей, зв’язків і трендів у великих обсягах даних. Він поєднує статистику, машинне навчання, бази даних і візуалізацію. За допомогою Data Mining компанії можуть прогнозувати продажі, виявляти шахрайство, аналізувати поведінку клієнтів чи оптимізувати виробництво. Ключова мета — перетворити «сирі» дані у знання, які мають практичну цінність. Процес включає етапи очищення даних, вибору ознак, моделювання, оцінювання та інтерпретації результатів. Data Mining — основа сучасної аналітики й бізнес-інтелекту.</li></ul></div></div>
+    </div>
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll(".content-section").forEach(sec => sec.classList.remove("active"));
+      const target = document.getElementById(sectionId);
+      if (target) {target.classList.add("active");window.scrollTo({top:0,behavior:"smooth"});}
+    }
+  </script>
+</body>
+</html>
